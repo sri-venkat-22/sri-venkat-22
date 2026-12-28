@@ -15,17 +15,14 @@ I build open-source AI tools in Python. I’m especially interested in how agent
 **[Loom](https://github.com/sri-venkat-22/loom)** &nbsp; `Python` `FastAPI` `LiteLLM`\
 Plan, edit, and test code with six agents in your terminal or browser. [Quick&nbsp;start](https://github.com/sri-venkat-22/loom#-quick-start) · [Latest&nbsp;release](https://github.com/sri-venkat-22/loom/releases/latest)
 
-**[Shramii](https://github.com/sri-venkat-22/shramii)** &nbsp; `LangGraph` `PostgreSQL`\
-Simulate repair calls in Hindi and English, fill cancelled slots, and flag urgent cases. [3‑minute&nbsp;demo](https://github.com/sri-venkat-22/shramii/blob/main/demo/README.md)
-
 **[IndusAI](https://github.com/sri-venkat-22/Indus-AI)** &nbsp; `Ollama` `FastAPI` `React`\
 Search scanned manuals offline, check the cited pages, and turn findings into reports or slides. [Run&nbsp;locally](https://github.com/sri-venkat-22/Indus-AI#quick-start)
 
-**[AEGIS Twin](https://github.com/sri-venkat-22/Logistics-Simulation)** &nbsp; `SimPy` `SUMO`\
-Simulate delivery delays on India’s freight routes and Hyderabad’s streets. [Tutorial](https://github.com/sri-venkat-22/Logistics-Simulation/blob/main/docs/TUTORIAL.md)
-
 **[Terra](https://github.com/sri-venkat-22/Terra)** &nbsp; `FastAPI` `PostGIS` `Next.js`\
 Explore flood risk and solar potential in Telangana with a source for each answer. [Architecture](https://github.com/sri-venkat-22/Terra/blob/main/docs/architecture.md)
+
+**[AEGIS Twin](https://github.com/sri-venkat-22/Logistics-Simulation)** &nbsp; `SimPy` `SUMO`\
+Simulate delivery delays on India’s freight routes and Hyderabad’s streets. [Tutorial](https://github.com/sri-venkat-22/Logistics-Simulation/blob/main/docs/TUTORIAL.md)
 
 <details>
 <summary><b>Languages and tools</b></summary>
