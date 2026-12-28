@@ -5,7 +5,8 @@ Env:
   USERNAME      GitHub login
   DISPLAY_NAME  name shown in the title (default "Sri Venkat")
   OUT           output path (default dist/activity-graph.svg)
-  DAYS          window size (default 31)
+  DAYS          graph window size (default 31)
+  SNAKE_DIR     optional output directory for the two calendar themes
 """
 import json
 import math
@@ -21,20 +22,18 @@ OUT = os.environ.get("OUT", "dist/activity-graph.svg")
 DAYS = int(os.environ.get("DAYS", "31"))
 
 QUERY = """
-query($login: String!, $from: DateTime!, $to: DateTime!) {
+query($login: String!) {
   user(login: $login) {
-    contributionsCollection(from: $from, to: $to) {
-      contributionCalendar { weeks { contributionDays { date contributionCount } } }
+    contributionsCollection {
+      contributionCalendar { weeks { contributionDays { date weekday contributionCount contributionLevel } } }
     }
   }
 }"""
 
 
-def fetch(days):
-    to = datetime.now(timezone.utc).replace(hour=23, minute=59, second=59, microsecond=0)
-    frm = (to - timedelta(days=days - 1)).replace(hour=0, minute=0, second=0)
-    body = json.dumps({"query": QUERY, "variables": {
-        "login": USER, "from": frm.isoformat(), "to": to.isoformat()}}).encode()
+def fetch_calendar():
+    # Use the same year and contribution levels as the GitHub profile.
+    body = json.dumps({"query": QUERY, "variables": {"login": USER}}).encode()
     req = urllib.request.Request("https://api.github.com/graphql", data=body, headers={
         "Authorization": f"bearer {TOKEN}", "Content-Type": "application/json",
         "User-Agent": "activity-graph"})
@@ -43,9 +42,9 @@ def fetch(days):
     if "errors" in data:
         sys.exit(f"GraphQL error: {data['errors']}")
     weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    days_ = [d for w in weeks for d in w["contributionDays"]]
-    days_.sort(key=lambda d: d["date"])
-    return [(d["date"], d["contributionCount"]) for d in days_][-days:]
+    if not weeks:
+        sys.exit("GitHub returned an empty contribution calendar")
+    return weeks
 
 
 def nice_max(v):
@@ -140,7 +139,12 @@ if __name__ == "__main__":
     else:
         if not TOKEN:
             sys.exit("GITHUB_TOKEN is not set")
-        series = fetch(DAYS)
+        weeks = fetch_calendar()
+        series = [(d["date"], d["contributionCount"])
+                  for week in weeks for d in week["contributionDays"]][-DAYS:]
+        if os.environ.get("SNAKE_DIR"):
+            from contribution_snake import write_snakes
+            write_snakes(weeks, os.environ["SNAKE_DIR"])
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(render(series))

@@ -1,33 +1,34 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="Sri Venkat Reddy — AI agents and geospatial systems" />
+  <img src="./assets/profile.svg" width="100%" alt="Sri Venkat Reddy — AI agents and developer tools" />
 </p>
 
 <img align="right" src="./assets/astronaut.svg" width="15%" alt="A waving astronaut" />
 
 I’m **Sri Venkat Reddy**, a final-year Computer Science student at **GRIET, Hyderabad** (B.Tech, 2023–27).
 
-I build AI tools that show their work. **Loom** lets you review a code change and rerun the tests. **Terra** cites the geospatial datasets behind each answer.
+I build open-source AI tools in Python. I’m especially interested in how agents share context, recover from failed tool calls, and decide when to ask a person for help.
 
-[Email](mailto:srivenkatreddy2208@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sri-venkat-reddy-5261a4316/) · [Repositories](https://github.com/sri-venkat-22?tab=repositories)
+[Email](mailto:srivenkatreddy2208@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/sri-venkat-reddy-5261a4316/) &nbsp;·&nbsp; [Repositories](https://github.com/sri-venkat-22?tab=repositories)
 
 ## Selected projects
 
 **[Loom](https://github.com/sri-venkat-22/loom)** &nbsp; `Python` `FastAPI` `LiteLLM`\
-Plan, build, and test a feature with six AI agents. Review each step in your terminal or browser.
+Plan, edit, and test code with six agents in your terminal or browser. [Quick&nbsp;start](https://github.com/sri-venkat-22/loom#-quick-start) · [Latest&nbsp;release](https://github.com/sri-venkat-22/loom/releases/latest)
 
-**[Terra](https://github.com/sri-venkat-22/Terra)** &nbsp; `FastAPI` `PostGIS` `Next.js`\
-Choose a point in Telangana to explore flood risk or see whether the site could support a solar farm.
-
-**[AEGIS Twin](https://github.com/sri-venkat-22/Logistics-Simulation)** &nbsp; `SimPy` `SUMO`\
-Simulate how disruptions affect deliveries across India’s freight network and on Hyderabad’s streets.
+**[Shramii](https://github.com/sri-venkat-22/shramii)** &nbsp; `LangGraph` `PostgreSQL`\
+Simulate repair calls in Hindi and English, fill cancelled slots, and flag urgent cases. [3‑minute&nbsp;demo](https://github.com/sri-venkat-22/shramii/blob/main/demo/README.md)
 
 **[IndusAI](https://github.com/sri-venkat-22/Indus-AI)** &nbsp; `Ollama` `FastAPI` `React`\
-Search scanned manuals offline, check the cited pages, and turn your findings into reports or slides.
+Search scanned manuals offline, check the cited pages, and turn findings into reports or slides. [Run&nbsp;locally](https://github.com/sri-venkat-22/Indus-AI#quick-start)
+
+**[AEGIS Twin](https://github.com/sri-venkat-22/Logistics-Simulation)** &nbsp; `SimPy` `SUMO`\
+Simulate delivery delays on India’s freight routes and Hyderabad’s streets. [Tutorial](https://github.com/sri-venkat-22/Logistics-Simulation/blob/main/docs/TUTORIAL.md)
+
+**[Terra](https://github.com/sri-venkat-22/Terra)** &nbsp; `FastAPI` `PostGIS` `Next.js`\
+Explore flood risk and solar potential in Telangana with a source for each answer. [Architecture](https://github.com/sri-venkat-22/Terra/blob/main/docs/architecture.md)
 
 <details>
-<summary><b>More about my work and tools</b></summary>
-
-I contribute to open-source AI projects and work on multi-agent systems, retrieval-augmented generation (RAG), and geospatial analysis with ISRO Bhuvan and Sentinel-2.
+<summary><b>Languages and tools</b></summary>
 
 | Area | Tools |
 | --- | --- |
@@ -35,7 +36,7 @@ I contribute to open-source AI projects and work on multi-agent systems, retriev
 | AI and retrieval | PyTorch, LangChain, LangGraph, MCP, scikit-learn, pandas |
 | Web | FastAPI, Flask, Node.js, React, Next.js |
 | Data | PostgreSQL, PostGIS, pgvector, Redis, MySQL, MongoDB |
-| Infrastructure | AWS, Google Cloud, Git |
+| Tools | Git, Docker, AWS, Google Cloud |
 
 </details>
 
@@ -45,12 +46,12 @@ I contribute to open-source AI projects and work on multi-agent systems, retriev
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-dark.svg" width="100%" alt="A snake tracing my GitHub contributions over the past year" />
+    <img src="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-dark.svg" width="100%" alt="My GitHub contributions over the past year, with a snake moving through empty squares" />
   </picture>
 </p>
 
 <details>
-<summary><b>Contribution graph and streak</b></summary>
+<summary><b>31-day graph and streak</b></summary>
 
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/activity-graph.svg" alt="Daily GitHub contributions over the past 31 days" />
