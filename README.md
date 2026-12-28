@@ -1,108 +1,70 @@
-<!-- ───────────────────────────── BANNER ───────────────────────────── -->
 <p align="center">
-  <img src="./assets/banner.svg" alt="Welcome to Sri Venkat's GitHub" width="100%" />
+  <img src="./assets/profile.svg" width="100%" alt="Sri Venkat Reddy — AI agents and geospatial systems" />
 </p>
 
-<!-- ───────────────────────────── SOCIALS ───────────────────────────── -->
-<p align="center">
-  <a href="https://linkedin.com/in/sri-venkat-reddy-5261a4316"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img align="right" src="./assets/astronaut.svg" width="15%" alt="A waving astronaut" />
 
-  <a href="https://www.leetcode.com/sri_venkat_22"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/srivenkat_22"><img src="https://img.shields.io/badge/CodeChef-000000?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-  <a href="https://www.hackerrank.com/23241a0587"><img src="https://img.shields.io/badge/HackerRank-000000?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-  <a href="mailto:srivenkatreddy2208@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+I’m **Sri Venkat Reddy**, a final-year Computer Science student at **GRIET, Hyderabad** (B.Tech, 2023–27).
 
-<p align="center">
-  <a href="https://github.com/sri-venkat-22">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=620&height=40&lines=Building+multi-agent+systems+that+ship+software;RAG+%C2%B7+LangGraph+%C2%B7+MCP+%C2%B7+FastAPI;Geospatial+AI+on+ISRO+Bhuvan+%2B+Sentinel-2;Coding+the+future%2C+one+commit+at+a+time+%3C%2F%3E" alt="Typing SVG" />
-  </a>
-</p>
+I build AI tools that show their work. **Loom** lets you review a code change and rerun the tests. **Terra** cites the geospatial datasets behind each answer.
 
-<!-- ───────────────────────────── ABOUT ───────────────────────────── -->
-<h2 align="center">👨‍🚀 About me</h2>
+[Email](mailto:srivenkatreddy2208@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sri-venkat-reddy-5261a4316/) · [Repositories](https://github.com/sri-venkat-22?tab=repositories)
 
-<img align="right" src="./assets/astronaut.svg" alt="Astronaut" width="260" />
+## Selected projects
 
-Hello there! I'm ***Sri Venkat Reddy***, a final-year Computer Science student who likes building AI systems end-to-end — from agent orchestration and retrieval pipelines to the APIs and infra that put them in front of users. Most of my time goes into multi-agent architectures, RAG, and geospatial intelligence.
+**[Loom](https://github.com/sri-venkat-22/loom)** &nbsp; `Python` `FastAPI` `LiteLLM`\
+Plan, build, and test a feature with six AI agents. Review each step in your terminal or browser.
 
-<p align="center">
-  🏛️ <b><i>B.Tech CSE @ GRIET, Hyderabad (2023–27)</i></b><br/>
-  🤖 <b><i>Building Loom — an agentic AI pair-programmer for the terminal</i></b><br/>
-  🛰️ <b><i>Building Terra — citation-backed geospatial intelligence for India</i></b><br/>
-  🌱 <b><i>Contributing to open-source AI / ML</i></b><br/>
-  📫 <b><i>srivenkatreddy2208@gmail.com</i></b>
-</p>
+**[Terra](https://github.com/sri-venkat-22/Terra)** &nbsp; `FastAPI` `PostGIS` `Next.js`\
+Choose a point in Telangana to explore flood risk or see whether the site could support a solar farm.
 
-<br clear="right"/>
+**[AEGIS Twin](https://github.com/sri-venkat-22/Logistics-Simulation)** &nbsp; `SimPy` `SUMO`\
+Simulate how disruptions affect deliveries across India’s freight network and on Hyderabad’s streets.
 
-<!-- ───────────────────────────── PROJECTS ───────────────────────────── -->
-<h2 align="center">🚧 Currently Building</h2>
+**[IndusAI](https://github.com/sri-venkat-22/Indus-AI)** &nbsp; `Ollama` `FastAPI` `React`\
+Search scanned manuals offline, check the cited pages, and turn your findings into reports or slides.
 
-<div align="center">
+<details>
+<summary><b>More about my work and tools</b></summary>
 
-| Project | What it is | Stack |
-|:--|:--|:--|
-| [**Loom**](https://github.com/sri-venkat-22/loom) | Agentic AI pair-programming CLI — orchestrator agent over MCP, persistent vector + relational memory, provider-agnostic LLMs | `Python` `LangGraph` `MCP` `pgvector` |
-| [**Terra**](https://github.com/sri-venkat-22/Terra) | Geospatial intelligence for India — turns a coordinate into source-cited data and AI answers that never fabricate values | `FastAPI` `PostGIS` `Redis` `Next.js` |
-| [**AEGIS Twin**](https://github.com/sri-venkat-22/Logistics-Simulation) | Two-scale digital twin of an Indian logistics network — SimPy macro twin, SUMO street-level twin of Hyderabad, Monte Carlo what-ifs | `SimPy` `SUMO` `Python` |
-| [**IndusAI**](https://github.com/sri-venkat-22/Indus-AI) | Air-gapped agentic workbench — local RAG with citations, on-device OCR, sandboxed agent, real Office deliverables | `Ollama` `FastAPI` `React` |
+I contribute to open-source AI projects and work on multi-agent systems, retrieval-augmented generation (RAG), and geospatial analysis with ISRO Bhuvan and Sentinel-2.
 
-</div>
+| Area | Tools |
+| --- | --- |
+| Languages | Python, JavaScript, Java, C |
+| AI and retrieval | PyTorch, LangChain, LangGraph, MCP, scikit-learn, pandas |
+| Web | FastAPI, Flask, Node.js, React, Next.js |
+| Data | PostgreSQL, PostGIS, pgvector, Redis, MySQL, MongoDB |
+| Infrastructure | AWS, Google Cloud, Git |
 
-<!-- ───────────────────────────── TECH ───────────────────────────── -->
-<h2 align="center">⚙️ Technologies</h2>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/pgvector-000000?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/GCP-000000?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-<!-- ───────────────────────────── STATS ───────────────────────────── -->
-<h2 align="center">📈 Statistics</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sri-venkat-22&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=000000&title_color=FFFFFF&text_color=D0D0D0&icon_color=FFFFFF&ring_color=FFFFFF&border_color=30363D&custom_title=Sri%20Venkat%27s%20GitHub%20Stats" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=sri-venkat-22&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=D0D0D0&dates=8B949E" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/activity-graph.svg" alt="Contribution graph" />
-</p>
+## GitHub activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-light.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/snake-dark.svg" width="100%" alt="A snake tracing my GitHub contributions over the past year" />
   </picture>
 </p>
 
-<!-- ───────────────────────────── FOOTER ───────────────────────────── -->
+<details>
+<summary><b>Contribution graph and streak</b></summary>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sri-venkat-22&label=Profile%20views&color=000000&style=for-the-badge" alt="Profile views" />
+  <img width="100%" src="https://raw.githubusercontent.com/sri-venkat-22/sri-venkat-22/output/activity-graph.svg" alt="Daily GitHub contributions over the past 31 days" />
+  <img src="https://streak-stats.demolab.com?user=sri-venkat-22&amp;background=000000&amp;border=30363D&amp;stroke=30363D&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=D0D0D0&amp;dates=8B949E" alt="Total GitHub contributions, current streak, and longest streak" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3A3A3A&height=110&section=footer" width="100%" />
+</details>
+
+<p align="center">
+  <a href="https://leetcode.com/u/sri_venkat_22/">LeetCode</a> ·
+  <a href="https://www.codechef.com/users/srivenkat_22">CodeChef</a> ·
+  <a href="https://www.hackerrank.com/profile/23241a0587">HackerRank</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sri-venkat-22&amp;label=Profile%20views&amp;color=000000&amp;style=for-the-badge" alt="Profile views" />
+</p>
